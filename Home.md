@@ -1,6 +1,6 @@
 Welcome to the **femb_udp wiki for the FNAL CE SBND test stand!**
 
-SBND CE FANL machine: > sbnd-test01.fnal.gov
+SBND CE FANL machine: sbnd-test01.fnal.gov
 
 
 1. Current values at the Power Supply
