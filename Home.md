@@ -4,7 +4,11 @@ SBND CE FANL machine: sbnd-test01.fnal.gov
 
 
 1 Current values at the Power Supply
+
 2 Initialize Power Supply remotely
+
 3 Initialize FEMB
+
 4 Read and write registers
+
 5 Sent internal DAC pulses to FEMB
