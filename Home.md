@@ -12,3 +12,8 @@ SBND CE FANL machine: sbnd-test01.fnal.gov
 4 Read and write registers
 
 5 Sent internal DAC pulses to FEMB
+
+6 Get data into root files
+
+7 Analyze root data files
+
